@@ -6,14 +6,14 @@
 - `python-gobject`
 - `gtk3`
 - `python-setuptools`
-- [python-i3ipc](https://github.com/altdesktop/i3ipc-python): for use with sway WM
+- `python-i3ipc`: for use with sway WM
 - `wlr-randr`: for use with other wlroots-based Wayland compositors
 
 The **Controls** module depends on:
 
-- `light`: for the brightness slider;
+- `light`: for the brightness slider
 - `alsa`, `alsa-utils`, `python-pyalsa`: for the volume slider *(the latter is not necessary, but 
-  recommended if available)*;
+  recommended if available)*
 - `bluez`, `bluez-utils`: for bluetooth status
 - `upower` or `acpi`: for battery status
 
