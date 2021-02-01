@@ -24,4 +24,4 @@ At the moment there's no config GUI. To add / remove / customize panels, you nee
 | "modules-right"       | list | []     | Modules to display in the right column. |
 | "modules-left"       | list | []     | Modules to display in the left column. |
 | "controls"       | bool |   false   | Controls is not a regular module, but the panel property. Set `true` to show controls in the panel. |
-| "homogeneous"       | bool |      | If a panel contains some `modules-center`, the columns width will be set equal (`"homogeneous": true`) automatically. If for some reason you don't want it to happen, you may set this value `false`. |
+| "homogeneous"       | bool/string | "auto"| If a panel contains some `modules-center`, the columns width will be set equal (`"homogeneous": true`) automatically. If for some reason you don't want it to happen, you may set this value `false`. |
