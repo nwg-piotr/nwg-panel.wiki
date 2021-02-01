@@ -36,3 +36,15 @@ sudo python setup.py install --optimize=1
 sudo rm -r /usr/lib/python3.9/site-packages/nwg-panel*
 sudo rm /usr/bin/nwg-panel
 ```
+
+# Usage
+
+Add to Autostart in your sway config file:
+
+`exec_always nwg-panel`
+
+This will start the panel with settings from the default `config` file and styling from the `style.css` file.
+
+Use `-c` or `--config` argument for a different config file name.
+
+Use `-s` or `--style` argument for a different css file name.
