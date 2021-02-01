@@ -45,6 +45,6 @@ exec_always nwg-panel
 
 This will start the panel with settings from the default `config` file and styling from the `style.css` file.
 
-Use `-c` or `--config` argument for a different config file name.
+Use `-c` or `--config` argument to specify a different config file name.
 
-Use `-s` or `--style` argument for a different css file name.
+Use `-s` or `--style` argument to specify a different css file name.
