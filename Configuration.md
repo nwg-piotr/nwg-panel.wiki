@@ -19,9 +19,9 @@ At the moment there's no config GUI. To add / remove / customize panels, you nee
 | "items-padding"       | int | 0      | Horizontal padding of the panel elements. |
 | "css-name"       | string | ""     | Optional name for use in the css file. |
 | "icons"       | string | ""     | Enter `"light"` for light or `"dark"` for dark custom icon set. Leave empty for GTK icons. |
-| "modules-left"       | array | []     | Modules to display in the left column. |
-| "modules-center"       | array | []     | Modules to display in the center column. |
-| "modules-right"       | array | []     | Modules to display in the right column. |
-| "modules-left"       | array | []     | Modules to display in the left column. |
+| "modules-left"       | list | []     | Modules to display in the left column. |
+| "modules-center"       | list | []     | Modules to display in the center column. |
+| "modules-right"       | list | []     | Modules to display in the right column. |
+| "modules-left"       | list | []     | Modules to display in the left column. |
 | "controls"       | bool |   false   | Controls is not a regular module, but the panel property. Set `true` to show controls in the panel. |
 | "homogeneous"       | bool |      | If a panel contains some `modules-center`, the columns width will be set equal (`"homogeneous": true`) automatically. If for some reason you don't want it to happen, you may set this value `false`. |
