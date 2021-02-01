@@ -41,7 +41,9 @@ sudo rm /usr/bin/nwg-panel
 
 Add to Autostart in your sway config file:
 
-`exec_always nwg-panel`
+```text
+exec_always nwg-panel
+```
 
 This will start the panel with settings from the default `config` file and styling from the `style.css` file.
 
