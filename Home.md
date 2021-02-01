@@ -33,6 +33,6 @@ sudo python setup.py install --optimize=1
 ## To uninstall
 
 ```text
-sudo rm -r /usr/lib/python3.9/site-packages/nwgcc*
-sudo rm /usr/bin/nwgcc
+sudo rm -r /usr/lib/python3.9/site-packages/nwg-panel*
+sudo rm /usr/bin/nwg-panel
 ```
