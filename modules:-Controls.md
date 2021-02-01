@@ -11,7 +11,7 @@ Controls is a panel property rather than a regular module. You don't add it to `
 | "icon-size"  | int | 16 | Icon size in pixels. |
 | "hover-opens"  | bool | "true" | Determines if to open the popup window on mouse hovering the widget. |
 | "css-name"  | bool | "false" | Optional name for use in the css file. |
-| "net-interface"  | str | "" | Name of the net interface to show in the net component. |
+| "net-interface"  | str | "" | Name of the net interface to show in the net component (e.g. `elp6s0`). |
 | "menu"  | dict | {}  | Defines a custom menu, appended to the popup window. See below for details. |
 
 ## Custom menu
