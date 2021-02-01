@@ -1,4 +1,4 @@
-This module creates a `Gtk.Button` with an icon, and a command assigned to it. You need to add an item named "**button**-somename", to `"modules-left"` (/ center / right), and define the button dictionary something like this:
+This module creates a `Gtk.Button` with an icon, and a command assigned to it. You need to add an item named "**button**&#8209;somename", to `"modules-left"` (/ center / right), and define the button dictionary something like this:
 
 | key           | value  | example      | description |
 | ------------------------ | ------- | -------------| ----------- |
