@@ -5,7 +5,7 @@ At the moment there's no config GUI. To add / remove / customize panels, you nee
 # Panel settings
 
 | key           | value  | default      | description |
-| ---------------- | ------- | -------------| ----------- |
+| ------------------------ | ------- | -------------| ----------- |
 | "output"       | string | ""            | Name of the screen to show the panel on. Leave blank to use the first detected output. |
 | "layer"       | string | "top"            | Determines if the panel is displayed in front (`top`) or behind the windows (`bottom`). |
 | "position"       | string | "top"            | Panel position can be `top` or `bottom`. Side panels are not supported. |
@@ -23,4 +23,4 @@ At the moment there's no config GUI. To add / remove / customize panels, you nee
 | "modules-center"       | array | []     | Modules to display in the center column. |
 | "modules-right"       | array | []     | Modules to display in the right column. |
 | "modules-left"       | array | []     | Modules to display in the left column. |
-| "homogeneous"       | bool |      | If a panel contains some `modules-center`, the columns width will be set equal (`"homogeneous" = true`. If for some reason you don't want it to happen, you may set this value `false`. |
+| "homogeneous"       | bool |      | If a panel contains some `modules-center`, the columns width will be set equal ("homogeneous" = true). <br />If for some reason you don't want it to happen, you may set this value `false`. |
