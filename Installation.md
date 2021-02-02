@@ -14,6 +14,7 @@ The **Controls** module depends on:
   recommended if available)*
 - `bluez`, `bluez-utils`: for bluetooth status
 - `upower` or `acpi`: for battery status
+- `python-netifaces`: for net interface status
 
 **Note:** for now the bluetooth status won't work on systemd-less distributions.
 
