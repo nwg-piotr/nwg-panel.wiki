@@ -35,6 +35,10 @@ sudo rm -r /usr/lib/python3.9/site-packages/nwg-panel*
 sudo rm /usr/bin/nwg-panel
 ```
 
+# To stay up to date
+
+The program is still under early development. Config keys may change unexpectedly. After installing the latest version, consider running it once with the `-r` | `--restore` argument, to overwrite your `config` and `style.css` files with current default ones.
+
 # To start
 
 Add to autostart in your sway config file:
