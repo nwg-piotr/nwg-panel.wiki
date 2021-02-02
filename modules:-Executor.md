@@ -13,3 +13,25 @@ The Executor module displays an icon, and a label on the basis of a script outpu
 | "on-right-click" | string | ""  | Command to execute on mouse right click. |
 | "on-scroll-up" | string | ""  | Command to execute on mouse scroll up. |
 | "on-scroll-down" | string | ""  | Command to execute on mouse scroll down. |
+
+## Script output
+
+Output of the `"script"` command should return 1 or 2 lines.
+
+### 2 lines long output
+
+By default we expect the icon path in the first line, and some text in the second one, e.g:
+
+```text
+$ psuinfo -IM
+/usr/share/psuinfo/mem.svg
+3.1/21.5 GB
+```
+
+However, the Executor module will also accept an icon name:
+
+```text
+$ /home/piotr/.config/nwg-panel/executors/arch_updates.py
+software-update-urgent
+1/2
+```
