@@ -38,7 +38,7 @@ sudo rm /usr/bin/nwg-panel
 
 # To stay up to date
 
-The program is still under early development. Config keys may change unexpectedly. After installing the latest version, consider running it once with the `-r` | `--restore` argument, to overwrite your `config` and `style.css` files with current default ones.
+The program is still under early development. Config keys may change unexpectedly. After installing the latest version, consider running it once with the `-r` | `--restore` argument, to overwrite your `config` and `style.css` files with current default ones. **To prevent your custom settings from being overwritten, save them under other filenames**. You can use them with `-c` and `-s` arguments.
 
 # To start
 
