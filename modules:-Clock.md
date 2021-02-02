@@ -10,5 +10,5 @@ The Clock module displays a label to show the `date` command output in the forma
 | "on-middle-click" | string | ""  | Command to execute on mouse middle click. |
 | "on-right-click" | string | ""  | Command to execute on mouse right click. |
 | "on-scroll-up" | string | ""  | Command to execute on mouse scroll up. |
-| "on-scroll-down" | string | ""  | Command to execute on mouse scroll up. |
+| "on-scroll-down" | string | ""  | Command to execute on mouse scroll down. |
 
