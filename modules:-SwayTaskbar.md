@@ -1,4 +1,6 @@
-The SwayTaskbar module displays tasks from a selected or all outputs, with the program icon and name, and the layout indicator; allows to switch between them, toggle the container layout (`tabbed stacking splitv splith`) with the mouse scroller. The context (right click) menu allows to move task to workspaces, toggle floating and kill the task.
+The SwayTaskbar module displays tasks from a selected or all outputs, with the program icon and name, and the layout indicator; allows to switch between them and toggle the container layout (`tabbed stacking splitv splith`) with the mouse scroller. The context (right click) menu allows to move task to workspaces, toggle floating and kill the task.
+
+
 
 | key                   | value  | default | description |
 | --------------------- | ------ | --------| ----------- |
