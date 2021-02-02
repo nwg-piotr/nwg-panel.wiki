@@ -3,6 +3,7 @@
 - `python` (python3)
 - `python-gobject`
 - `gtk3`
+- `gtk-layer-shell`
 - `python-setuptools`
 - `python-i3ipc`: for use with sway WM
 - `wlr-randr`: for use with other wlroots-based Wayland compositors
