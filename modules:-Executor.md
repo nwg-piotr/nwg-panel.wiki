@@ -46,3 +46,5 @@ $ psuinfo -CM
 ```
 
 or an icon path, or icon name.
+
+The "continuous output" feature known from tint2 is not supported.
