@@ -1,4 +1,4 @@
-The Executor module displays an icon, and a label on the basis of a script output, in user-defined intervals.
+The Executor module displays an icon, and a label on the basis of a script output, in user-defined intervals. You need to add an item named "executor‑somename", to "modules-left" (`/ center / right`), and define the executor:
 
 | key            | value    | default | description |
 | ------------------------- | ------- | -------------| ----------- |
@@ -35,3 +35,14 @@ $ /home/piotr/.config/nwg-panel/executors/arch_updates.py
 software-update-urgent
 1/2
 ```
+
+### 1 line long output
+
+We expect either a line of text:
+
+```text
+$ psuinfo -CM
+3.2/21.5 GB
+```
+
+or an icon path, or icon name.
