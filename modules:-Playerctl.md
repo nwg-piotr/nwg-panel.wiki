@@ -1,4 +1,4 @@
-The Playerctl module is a set of buttons, and a label to control mpris media player with the [Playerctl](https://github.com/altdesktop/playerctl) utility.
+The Playerctl module is a set of buttons, and a label to control mpris media player with the [Playerctl](https://github.com/altdesktop/playerctl) utility (dependency!).
 
 | key          | value  | default      | description |
 | --------------------- | ------- | -------------| ----------- |
