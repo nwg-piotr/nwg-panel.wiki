@@ -4,4 +4,4 @@ This software will not work on GNOME Wayland session.
 
 ## Contributions
 
-I do look forward to seeing your ideas and creativity, but **please hold on for awhile**. I'm working on a config GUI, and by the way numerous bugs and inconsistencies are being detected and fixed. Version 0.1.0 is around the corner, just give me some more days.
+I do look forward to seeing your ideas and creativity, but **please hold on for awhile**. I'm working on a config GUI, and by the way numerous bugs and inconsistencies are being detected and fixed. Version 0.1.0 is just around the corner. Give me some more days.
