@@ -9,3 +9,7 @@ The initial window allows to manage your config files, add / reorder / remove pa
 Click a pencil to edit a panel.
 
 ![config-panel.png](https://scrot.cloud/images/2021/02/15/config-panel.png)
+
+Click the Modules left (/center / right) button to add, reorder or remove modules.
+
+![config-modules.png](https://scrot.cloud/images/2021/02/15/config-modules.png)
