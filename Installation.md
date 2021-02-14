@@ -27,14 +27,13 @@ The **Playerctl** module depends on:
 ```text
 git clone https://github.com/nwg-piotr/nwg-panel.git
 cd nwg-panel
-sudo python setup.py install --optimize=1
+sudo ./install.sh
 ```
 
 # To uninstall
 
 ```text
-sudo rm -r /usr/lib/python3.9/site-packages/nwg-panel*
-sudo rm /usr/bin/nwg-panel
+sudo ./uninstall.sh
 ```
 
 # To stay up to date
