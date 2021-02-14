@@ -36,10 +36,6 @@ sudo ./install.sh
 sudo ./uninstall.sh
 ```
 
-# To stay up to date
-
-The program is still under early development. Config keys may change unexpectedly. After installing the latest version, consider running it once with the `-r` | `--restore` argument, to overwrite your `config` and `style.css` files with current default ones. **To prevent your custom settings from being overwritten, save them under other filenames**. You can use them with `-c` and `-s` arguments.
-
 # To start
 
 Add to autostart in your sway config file:
@@ -53,3 +49,5 @@ This will start the panel with settings from the default `config` file and styli
 Use `-c` or `--config` argument to specify a different config file name.
 
 Use `-s` or `--style` argument to specify a different css file name.
+
+Use `-r` or `--restore` argument to restore default `config` and `style.css`.
