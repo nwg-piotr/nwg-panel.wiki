@@ -13,9 +13,3 @@ Click a pencil to edit a panel.
 Click the Modules left (/center / right) button to add, reorder or remove modules.
 
 ![config-modules.png](https://scrot.cloud/images/2021/02/15/config-modules.png)
-
-Select widget / popup window components to be shown. You may add on-click commands where applicable.
-
-![controls-settings.png](https://scrot.cloud/images/2021/02/15/controls-settings.png)
-
-Check `Hover opens` for the Controls window to open on mouse hovering the widget. Check `Leave closes` for the window to close when the mouse pointer leaves it.
