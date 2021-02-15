@@ -9,3 +9,7 @@ Select widget / popup window components to be shown. You may add on-click comman
 ![controls-settings.png](https://scrot.cloud/images/2021/02/15/controls-settings.png)
 
 Check `Hover opens` for the Controls window to open on mouse hovering the widget. Check `Leave closes` for the window to close when the mouse pointer leaves it.
+
+Define custom items to appear in the window below the built-in components:
+
+![controls-custom-items.png](https://scrot.cloud/images/2021/02/15/controls-custom-items.png)
