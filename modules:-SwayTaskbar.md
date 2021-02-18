@@ -7,4 +7,4 @@ In the `Workspaces-menu` field you need to put the workspaces you defined in the
 ![module-sway-taskbar.png](https://scrot.cloud/images/2021/02/15/module-sway-taskbar.png)
 
 In case you use the [autotiling](https://github.com/nwg-piotr/autotiling) script on selected workspaces (`-w` | `--workspaces` argument),
-remember to start autotiling before the panel. This way you'll be able to see which workspaces autotiling is active on in the Sway Taskbar: "a" will be added before the workspace number. Autotiling 1.4 needed.
+remember to start autotiling **before** the panel. This way you'll be able to see which workspaces autotiling is active on in the Sway Taskbar: "a" will be added before the workspace number. Autotiling 1.4 needed.
