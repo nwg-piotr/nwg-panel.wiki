@@ -20,7 +20,7 @@ The **Controls** module depends on:
 - `alsa`, `alsa-utils`, `python-pyalsa`: for the volume slider *(the latter is not necessary, but 
   recommended if available)*
 - `bluez`, `bluez-utils`: for bluetooth status
-- `upower` or `acpi`: for battery status
+- `python-psutil`: for battery status
 - `python-netifaces`: for net interface status
 
 **Note:** for now the bluetooth status won't work on systemd-less distributions.
