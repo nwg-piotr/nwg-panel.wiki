@@ -2,3 +2,4 @@ In your config directory/nwg-panel you'll find 2 sample executors. The `arch_upd
 
 For some useful system info you may use the [gopsuinfo](https://github.com/nwg-piotr/gopsuinfo) project. Well, my old [psuinfo](https://github.com/nwg-piotr/psuinfo) script does the same job, but the golang version is much lighter on resources.
 
+[![gopsuinfo.png](https://scrot.cloud/images/2021/02/26/gopsuinfo.png)](https://scrot.cloud/image/B8tCg)
