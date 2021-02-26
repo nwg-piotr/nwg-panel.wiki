@@ -1,6 +1,6 @@
 The Executor module displays an icon, and a label on the basis of a script output, in user-defined intervals. You may assign mouse events to it.
 
-![module-executor.png](https://scrot.cloud/images/2021/02/15/module-executor.png)
+![module-executor-1.png](https://scrot.cloud/images/2021/02/26/module-executor-1.png)
 
 ## Script output
 
@@ -36,3 +36,5 @@ $ psuinfo -CM
 or an icon path, or icon name.
 
 The "continuous output" feature known from tint2 is not supported.
+
+Also check [Some useful executors](https://github.com/nwg-piotr/nwg-panel/wiki/Some-useful-executors).
