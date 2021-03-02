@@ -22,6 +22,7 @@ The **Controls** module depends on:
 - `bluez`, `bluez-utils`: for bluetooth status
 - `python-psutil`: for battery status
 - `python-netifaces`: for net interface status
+- `pulseaudio`: for audio output switcher (also `pulseaudio-utils` e.g. on Alpine Linux)
 
 **Note:** for now the bluetooth status won't work on systemd-less distributions.
 
