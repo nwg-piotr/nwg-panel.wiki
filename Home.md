@@ -1,3 +1,1 @@
-This panel is being developed with sway Window Manager in mind. It should work on other wlroots-based Wayland compositors, but it doesn't make much sense until a wlroots taskbar is developed. This may, or may not happen in the future.
-
-This software will not work on GNOME Wayland session. 
+This panel is being developed with [sway](https://github.com/swaywm/sway) in mind. It should work on other wlroots-based Wayland compositors, but it doesn't make much sense unless a wlroots taskbar is developed. This may, or may not happen in the future.
