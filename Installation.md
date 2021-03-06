@@ -17,8 +17,7 @@ Install `nwg-panel` from AUR. If you use Bluetooth or if you'd like to run nwg-p
 The **Controls** module depends on:
 
 - `light`: for the brightness slider
-- `alsa`, `alsa-utils`, `python-pyalsa`: for the volume slider *(the latter is not necessary, but 
-  recommended if available)*
+- `pamixer`: for the volume slider
 - `bluez`, `bluez-utils`: for bluetooth status
 - `python-psutil`: for battery status
 - `python-netifaces`: for net interface status
