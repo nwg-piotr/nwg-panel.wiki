@@ -4,7 +4,7 @@ The DwlTags module displays tags (free, occupied, selected), layout and the acti
 
 ## How it works
 
-For the interface to work, you need to start dwl with the `dwl -s nwg-dwl-interface` command. Probably so far you used the `-s` argument to autostart various stuff. From now on you may do it in the `~/.config/nwg-panel/autostart-dwl.sh` file. It may look something like this:
+For the interface to work, you need to start dwl with the `dwl -s nwg-dwl-interface` command. Probably so far you used the `-s` argument to autostart stuff. From now on you may do it in the `~/.config/nwg-panel/autostart-dwl.sh` file. Mine looks like this:
 
 ```bash
 #!/usr/bin/env bash
