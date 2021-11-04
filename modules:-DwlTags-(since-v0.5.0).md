@@ -66,7 +66,7 @@ In case you've just installed nwg-panel for the first time, this has already bee
 
 ## Configuration
 
-There are only two thing to configure:
+There are only two things to configure:
 
 1. tag names
 
