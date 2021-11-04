@@ -1,4 +1,4 @@
-The DwlTags module displays tags (free, occupied, selected), layout and the active window name from the [dwl Wayland compositor](https://github.com/djpohly/dwl). Starting from v0.5.0, nwg-panel comes with the new entry point `nwg-dwl-interface`, which provides dwl -> panel communication. It also executes the autostart script, if found.
+The DwlTags module displays tags (free, occupied, selected), layout and the active window name from the [dwl Wayland compositor](https://github.com/djpohly/dwl). Starting from v0.5.0, nwg-panel comes with the `nwg-dwl-interface` entry point, which provides dwl -> panel communication. It also executes the autostart script, if found.
 
 ![sway-taskbar-overview.png](https://scrot.cloud/images/2021/11/04/dwl-tags.png)
 
