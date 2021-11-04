@@ -24,7 +24,7 @@ If you'd like to use another signal, e.g. `SIGUSR2`, you need to:
 1. specify the signal number with the environment variable while starting dwl: `dwl -s 'SIG=12 nwg-dwl-interface'`
 2. remember to start nwg-panel with the `-sigdwl` flag: `nwg-panel -c your_config_file_name -sigdwl 12`
 
-You also need to add some definitions to the `~/.config/nwg-panel/style.css` file (or whichever css file you use):
+You also need to add some definitions to the `~/.config/nwg-panel/style.css` (or whichever css file you use):
 
 ```css
 #dwl-tag-box {
