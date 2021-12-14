@@ -18,7 +18,8 @@ The **Controls** module depends on:
 
 - `light`: for the brightness slider
 - `pamixer`: for the volume slider
-- `python-pybluez` (`python3-bluez` / `py3-bluez`): for bluetooth status
+- ~~`python-pybluez` (`python3-bluez` / `py3-bluez`): for bluetooth status~~
+- `bluez-utils` (`bluez`): for bluetooth status (since v0.5.2)
 - `python-psutil`: for battery status
 - `python-netifaces`: for net interface status
 - `libpulse`: for audio output switcher (should be installed as a `pamixer` dependency)
