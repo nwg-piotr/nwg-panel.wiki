@@ -2,7 +2,7 @@
 
 ## Arch Linux
 
-Install `nwg-panel` from AUR. If you use Bluetooth or if you'd like to run nwg-panel on a Wayland compositor other than sway, take a look at optional dependencies.
+Install `nwg-panel` from AUR. If you'd like to run nwg-panel on a Wayland compositor other than sway, take a look at optional dependencies.
 
 # Dependencies
 
