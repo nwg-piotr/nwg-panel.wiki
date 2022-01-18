@@ -37,4 +37,10 @@ or an icon path, or icon name.
 
 The "continuous output" feature known from tint2 is not supported.
 
+## Database
+
+Executors database is a common file to store your executors in. You may add your executor to it, and then import it to any other panel. 
+
+![module-executor-1.png](https://scrot.cloud/images/2022/01/18/executor-database.png)
+
 Also check [Some useful executors](https://github.com/nwg-piotr/nwg-panel/wiki/Some-useful-executors).
