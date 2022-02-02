@@ -8,7 +8,7 @@ The initial window allows to manage your config files, add / reorder / remove pa
 
 Click a pencil to edit a panel.
 
-![config-panel.png](https://scrot.cloud/images/2021/02/15/config-panel.png)
+![config-panel.png](https://raw.githubusercontent.com/nwg-piotr/nwg-shell/main/images/nwg-panel/config-panel.png)
 
 Click the Modules left (/center / right) button to add, reorder or remove modules.
 
