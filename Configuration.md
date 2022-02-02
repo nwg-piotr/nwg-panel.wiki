@@ -4,7 +4,7 @@ Run `nwg-panel-config` to manage your panels. It should be visible to your launc
 
 The initial window allows to manage your config files, add / reorder / remove panels, and choose one to edit.
 
-![panel-selector.png](https://scrot.cloud/images/2021/02/15/panel-selector.png)
+![panel-selector.png](https://raw.githubusercontent.com/nwg-piotr/nwg-shell/main/images/nwg-panel/panel-selector.png)
 
 Click a pencil to edit a panel.
 
