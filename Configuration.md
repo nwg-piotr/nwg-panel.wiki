@@ -12,4 +12,4 @@ Click a pencil to edit a panel.
 
 Click the Modules left (/center / right) button to add, reorder or remove modules.
 
-![config-modules.png](https://scrot.cloud/images/2021/02/15/config-modules.png)
+![config-modules.png](https://raw.githubusercontent.com/nwg-piotr/nwg-shell/main/images/nwg-panel/config-modules.png)
