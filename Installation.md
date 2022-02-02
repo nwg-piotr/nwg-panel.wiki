@@ -18,7 +18,6 @@ The **Controls** module depends on:
 
 - `light`: for the brightness slider
 - `pamixer`: for the volume slider
-- ~~`python-pybluez` (`python3-bluez` / `py3-bluez`): for bluetooth status~~
 - `bluez-utils` (`bluez`): for bluetooth status (since v0.5.2)
 - `python-psutil`: for battery status
 - `python-netifaces`: for net interface status
@@ -27,7 +26,15 @@ The **Controls** module depends on:
 **Note:** for now the bluetooth status won't work on systemd-less distributions.
 
 The **Playerctl** module depends on: 
-  - `playerctl` 
+- `playerctl` 
+
+The **Taskbar** module depends on:
+
+- `python-dasbus` library
+
+The **SwayNC** module depends on:
+
+- [swaync](https://github.com/ErikReider/SwayNotificationCenter)
 
 # To install
 
