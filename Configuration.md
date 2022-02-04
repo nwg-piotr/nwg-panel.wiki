@@ -4,12 +4,12 @@ Run `nwg-panel-config` to manage your panels. It should be visible to your launc
 
 The initial window allows to manage your config files, add / reorder / remove panels, and choose one to edit.
 
-![panel-selector.png](https://raw.githubusercontent.com/nwg-piotr/nwg-shell/main/images/nwg-panel/panel-selector.png)
+![panel-selector.png](https://raw.githubusercontent.com/nwg-piotr/nwg-shell-resources/master/images/nwg-panel/panel-selector.png)
 
 Click a pencil to edit a panel.
 
-![config-panel.png](https://raw.githubusercontent.com/nwg-piotr/nwg-shell/main/images/nwg-panel/config-panel.png)
+![config-panel.png](https://raw.githubusercontent.com/nwg-piotr/nwg-shell-resources/master/images/nwg-panel/config-panel.png)
 
 Click the Modules left (/center / right) button to add, reorder or remove modules.
 
-![config-modules.png](https://raw.githubusercontent.com/nwg-piotr/nwg-shell/main/images/nwg-panel/config-modules.png)
+![config-modules.png](https://raw.githubusercontent.com/nwg-piotr/nwg-shell-resources/master/images/nwg-panel/config-modules.png)
