@@ -12,6 +12,7 @@ Install `nwg-panel` from AUR. If you'd like to run nwg-panel on a Wayland compos
 - `gtk-layer-shell`
 - `python-setuptools`
 - `python-i3ipc`: for use with sway WM
+- `python-dasbus`: for system tray module
 - `wlr-randr`: for use with other wlroots-based Wayland compositors
 
 The **Controls** module depends on:
