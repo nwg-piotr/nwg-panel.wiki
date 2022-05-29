@@ -69,3 +69,13 @@ Use `-c` or `--config` argument to specify a different config file name.
 Use `-s` or `--style` argument to specify a different css file name.
 
 Use `-r` or `--restore` argument to restore default `config` and `style.css`.
+
+## Running as a systemd service
+
+Instead of auto-starting the panel, you may use the systemd service:
+
+```text
+systemctl --user enable nwg-panel.service
+```
+
+**DO NOT USE THIS WITH nwg-shell**, as it doesn't pass necessary arguments.
