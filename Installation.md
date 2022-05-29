@@ -78,4 +78,4 @@ Instead of auto-starting the panel, you may use the systemd service:
 systemctl --user enable nwg-panel.service
 ```
 
-**DO NOT USE THIS WITH nwg-shell**, as it doesn't pass necessary arguments.
+**DO NOT USE THIS WITH [nwg-shell](https://github.com/nwg-piotr/nwg-shell)**, as it doesn't pass necessary arguments.
