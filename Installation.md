@@ -33,12 +33,6 @@ cd nwg-panel
 sudo ./install.sh
 ```
 
-# To uninstall
-
-```text
-sudo ./uninstall.sh
-```
-
 # To start
 
 Add to autostart in your sway config file:
