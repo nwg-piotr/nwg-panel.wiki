@@ -7,3 +7,5 @@ You need to provide your own [API Key](https://openweathermap.org/appid) (appid)
 ![image](https://user-images.githubusercontent.com/20579136/174462169-33a03392-f3fb-4a04-aac8-f81612d9999a.png)
 
 The `Module ID` value in the very bottom identifies the files used to cache your weather and forecast data, placed in your tmp directory. If you use more than one OpenWeather module instance (1 per panel allowed), you'll have more tmp files. Their names will be suffixed with the module id value.
+
+Colorful weather icons come from **Modern Weather Icon Pack** at [www.dovora.com](https://www.dovora.com/resources/weather-icons), licensed under the [Creative Commons Attribution-ShareAlike 4.0 International License](http://creativecommons.org/licenses/by-sa/4.0/).
