@@ -2,7 +2,7 @@ The OpenWeather module requests weather data from the openweathermap.org [Curren
 
 ![image](https://user-images.githubusercontent.com/20579136/174462155-4bf035d4-3b27-46fe-8050-e0de9968456e.png)
 
-You need to provide your own [API Key](https://openweathermap.org/appid) (appid), and set your location data. If you use the panel together with [nwg-shell](https://github.com/nwg-piotr/nwg-shell), the module will initially try to use the location you set in the shell Night Light settings.
+You need to provide your own [API Key](https://openweathermap.org/appid) (appid), and set your location data. If you use the panel together with [nwg-shell](https://github.com/nwg-piotr/nwg-shell), the module will initially try to use the location you set in the shell Night Light settings. You may use languages supported by the openweather service, as described [here](https://openweathermap.org/current#multi). Few of them have their appropriate translations in the module UI, however. Feel free to submit your language to [this directory](https://github.com/nwg-piotr/nwg-panel/tree/master/nwg_panel/langs).
 
 ![image](https://user-images.githubusercontent.com/20579136/174462169-33a03392-f3fb-4a04-aac8-f81612d9999a.png)
 
