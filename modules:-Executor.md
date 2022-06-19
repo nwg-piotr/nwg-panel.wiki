@@ -1,6 +1,6 @@
 The Executor module displays an icon, and a label on the basis of a script output, in user-defined intervals. You may assign mouse events to it.
 
-![module-executor-1.png](https://scrot.cloud/images/2021/02/26/module-executor-1.png)
+![image](https://user-images.githubusercontent.com/20579136/174461336-c59e9352-2bc4-41d8-94e3-2d273385900d.png)
 
 ## Script output
 
@@ -42,6 +42,6 @@ The "continuous output" feature known from tint2 is not supported.
 Executors database is a common file to store your executors in. You may add your executor to it, and then import it to any other panel. 
 Available since v0.5.7.
 
-![module-executor-1.png](https://scrot.cloud/images/2022/01/18/executor-database.png)
+![image](https://user-images.githubusercontent.com/20579136/174461375-ec0ccb93-5111-4bc9-88f0-bc7d1fe74343.png)
 
 Also check [Some useful executors](https://github.com/nwg-piotr/nwg-panel/wiki/Some-useful-executors).
