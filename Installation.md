@@ -10,7 +10,7 @@ Install `nwg-panel` from AUR. If you'd like to run nwg-panel on a Wayland compos
 - `gtk-layer-shell`
 - `gtk3`
 - `light` or `brightnessctl`
-- `nwg-icon-picker` (AUR)
+- [nwg-icon-picker](https://github.com/nwg-piotr/nwg-icon-picker) [AUR]
 - `pamixer`
 - `playerctl`
 - `python` (python3)
