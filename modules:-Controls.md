@@ -1,6 +1,6 @@
-Controls is a panel property rather than a regular module. You don't add it to `"modules-left"` (/ center / right), but choose a postion in the panel settings: `right`, `left` or `off` in order not to show the Controls widget. It displays a panel widget and a window:
+Controls is a panel property rather than a regular module. You don't add it to `"modules-left"` (/ center / right), but choose a postion in the panel settings: `right`, `left` or `off` in order not to show the Controls widget. It displays a panel widget and a popup window with configurable components:
 
-![controls-overview.png](https://scrot.cloud/images/2021/02/15/controls-overview.png)
+![image](https://user-images.githubusercontent.com/20579136/174461137-c46238d7-2347-40ed-a6e4-f5f638da03f3.png)
 
 Select if you want to edit Controls settings or user-definable components:
 
