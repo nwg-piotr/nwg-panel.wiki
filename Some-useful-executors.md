@@ -2,13 +2,12 @@ In your config directory/nwg-panel/executors you'll find 2 sample executors. The
 
 For some useful system info you may use [gopsuinfo](https://github.com/nwg-piotr/gopsuinfo). Well, my old [psuinfo](https://github.com/nwg-piotr/psuinfo) script does the same job, but the golang version is lighter on resources.
 
-[![gopsuinfo.png](https://scrot.cloud/images/2021/02/26/gopsuinfo.png)](https://scrot.cloud/image/B8tCg)
+![image](https://user-images.githubusercontent.com/20579136/174461811-80acb741-5778-4075-b32c-2489e6726cdc.png)
 
 1. `gopsuinfo -i a`
 2. `gopsuinfo -c g`
 3. `gopsuinfo -i t`
 4. `gopsuinfo -i m`
 5. `gopsuinfo -i n`
-6. `gopsuinfo -i u`
 
 Type `gopsuinfo -h` for more options.
