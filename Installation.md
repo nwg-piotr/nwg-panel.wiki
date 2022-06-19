@@ -18,7 +18,7 @@ Install `nwg-panel` from AUR. If you'd like to run nwg-panel on a Wayland compos
 
 The **Controls** module depends on:
 
-- `light`: for the brightness slider
+- `light` or `brightnessctl`: for the brightness slider
 - `pamixer`: for the volume slider
 - `bluez-utils` (`bluez`): for bluetooth status (since v0.5.2)
 - `python-psutil`: for battery status
