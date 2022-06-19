@@ -1,6 +1,6 @@
 The DwlTags module displays tags (free, occupied, selected), layout and the active window name from the [dwl Wayland compositor](https://github.com/djpohly/dwl). Starting from v0.5.0, nwg-panel comes with the `nwg-dwl-interface` entry point, which provides dwl -> panel communication. It also executes the autostart script, if found.
 
-![sway-taskbar-overview.png](https://scrot.cloud/images/2021/11/04/dwl-tags.png)
+**Note: this module in not under active development, at least for now.**
 
 ## How it works
 
@@ -74,4 +74,4 @@ If you'd like your tags to have other names than just numbers, define them here,
 
 2. window title length limit
 
-![sway-taskbar-overview.png](https://scrot.cloud/images/2021/11/04/dwl-tags-config.png)
+![image](https://user-images.githubusercontent.com/20579136/174461312-02653e08-1740-4dc8-b57e-c009efd8a29a.png)
