@@ -21,4 +21,4 @@ Take a look at comments in the default `style.css` file to learn more.
 
 It is not a common practice to put images into the config directory. But this project is all about icons! I didn't want to make you deal with sudo-protected paths, nor place the resources you're likely to want to change on another path inside $HOME.
 
-On first run the basic light and custom dark icon sets will be copied to your config dir. Most part of them is based on symbolic icons from my favourite Papirus icon theme. You may freely replace each one with your own under the same name. Also you can delete each own icon, and the program will restore the default icon on next run. 
+On first run the basic light, dark and color (weather only) icon sets will be copied to your config dir. Most part of them is based on symbolic icons from my favourite Papirus icon theme. You may freely replace each one with your own under the same name. Also you can delete each own icon, and the program will restore the default icon on next run. 
