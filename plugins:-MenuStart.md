@@ -12,8 +12,8 @@ a pinned item to unpin it. The pinned items cache is shared with the `nwggrid` c
 In the bottom-right corner of the window you'll also see a set of buttons: logout, lock screen, restart and shutdown.
 The commands attached to them may be defined in the nwg-panel settings or given as the arguments.
 
-![menu-start-01.png](https://scrot.cloud/images/2021/05/06/menu-start-01.png)
+![image](https://user-images.githubusercontent.com/20579136/174461684-ef822fb4-f4aa-4046-8dd8-a019b4aed664.png)
 
 Open the panel configuration to customize the window and redefine actions attached to buttons.
 
-![menu-start-02.png](https://scrot.cloud/images/2021/05/06/menu-start-02.png)
+![image](https://user-images.githubusercontent.com/20579136/174461703-278a48f0-f34e-412d-bbb2-46f3bc4eab2e.png)
