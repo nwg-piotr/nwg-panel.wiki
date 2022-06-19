@@ -6,37 +6,24 @@ Install `nwg-panel` from AUR. If you'd like to run nwg-panel on a Wayland compos
 
 # Dependencies
 
-- `python` (python3)
-- `python-gobject`
-- `gtk3`
+- `bluez-utils`
 - `gtk-layer-shell`
-- `python-setuptools`
-- `python-i3ipc`: for use with sway WM
-- `python-dasbus`: for system tray module
-- `python-requests`: for OpenWeather module
-- `wlr-randr`: for use with other wlroots-based Wayland compositors
-
-The **Controls** module depends on:
-
-- `light` or `brightnessctl`: for the brightness slider
-- `pamixer`: for the volume slider
-- `bluez-utils` (`bluez`): for bluetooth status (since v0.5.2)
-- `python-psutil`: for battery status
-- `python-netifaces`: for net interface status
-- `libpulse`: for audio output switcher (should be installed as a `pamixer` dependency)
-
-**Note:** for now the bluetooth status won't work on systemd-less distributions.
-
-The **Playerctl** module depends on: 
-- `playerctl` 
-
-The **Taskbar** module depends on:
-
-- `python-dasbus` library
-
-The **SwayNC** module depends on:
-
-- [swaync](https://github.com/ErikReider/SwayNotificationCenter)
+- `gtk3`
+- `light` or `brightnessctl`
+- `nwg-icon-picker` (AUR)
+- `pamixer`
+- `playerctl`
+- `python` (python3)
+- `python-dasbus`
+- `python-gobject`
+- `python-i3ipc`
+- `python-netifaces`
+- `python-psutil`
+- `python-requests`
+- `python-setuptools` (make)
+- `python-wheel` (make)
+- `swaync` (optional) – for Sway Notification Center support
+- `wlr-randr` (optional) – for non-sway Wayland WMs support
 
 # To install
 
