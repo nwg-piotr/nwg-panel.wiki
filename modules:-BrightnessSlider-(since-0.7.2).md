@@ -7,3 +7,5 @@ Since v0.7.2 the brightness slider in the [Controls module](https://github.com/n
 <div align="center" ><img src="https://user-images.githubusercontent.com/20579136/175500605-a4a94225-e4e9-41fd-b0c2-f3bbfe044109.png"></div>
 
 You need to install `ddcutil` and give it all necessary permissions, following [this guide](https://www.ddcutil.com/i2c_permissions). In case it happened not to work, you may need to start `i2c-dev` in `/etc/modules-load.d/i2c-dev.conf` (or another location named in `man modules-load.d`).
+
+Your monitor needs to support [DDC/CI](https://en.wikipedia.org/wiki/Display_Data_Channel), and it must be enabled in monitor settings.
