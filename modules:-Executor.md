@@ -1,4 +1,4 @@
-The Executor module displays an icon, and a label on the basis of a script output, in user-defined intervals. You may assign mouse events to it.
+**The Executor module displays an icon, and a label on the basis of a script output, in user-defined intervals. You may assign mouse events to it.**
 
 ![image](https://user-images.githubusercontent.com/20579136/174461336-c59e9352-2bc4-41d8-94e3-2d273385900d.png)
 
@@ -8,7 +8,7 @@ Output of the `"script"` command should return 1 or 2 lines.
 
 ### 2 lines long output
 
-By default we expect the icon path in the first line, and some text in the second one, e.g:
+By default we expect the *icon path* in the first line, and some text in the second one, e.g:
 
 ```text
 $ psuinfo -IM
@@ -16,7 +16,7 @@ $ psuinfo -IM
 3.1/21.5 GB
 ```
 
-However, the Executor module will also accept an icon name:
+The Executor module will also accept an *icon name*:
 
 ```text
 $ /home/piotr/.config/nwg-panel/executors/arch_updates.py
