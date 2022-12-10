@@ -66,7 +66,7 @@ Project: https://github.com/nwg-piotr/nwg-shell
 License: MIT
 
 Usage:
-0. Save this script as 'keyboard-layout' on your $PATH (e.g. '~/bin/keyboard-layout` or '~/.local/bin/keyboard-layout`).
+0. Save this script as 'keyboard-layout' on your $PATH (e.g. '~/bin/keyboard-layout` or '~/.local/bin/keyboard-layout`), make executable.
 1. Edit, to enter your `keyboard_id`, preferred `icon` and `sig_num`.
 2. In nwg-shell-config create a new executor called "executor-keyboard".
 3. Set "Script" to "keyboard-layout".
