@@ -1,4 +1,4 @@
-**The Executor module displays an icon, and a label, on the basis of a script output, refreshed in user-defined intervals or on a signal.. You may assign mouse events to it.**
+**The Executor module displays an icon, and a label, on the basis of a script output, refreshed in user-defined intervals or on a signal. You may assign mouse events to it.**
 
 ![image](https://user-images.githubusercontent.com/20579136/174461336-c59e9352-2bc4-41d8-94e3-2d273385900d.png)
 
