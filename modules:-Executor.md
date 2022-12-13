@@ -58,6 +58,9 @@ The example executor below shows the current keyboard layout, and switches layou
 #!/usr/bin/env python3
 
 """
+#!/usr/bin/env python3
+
+"""
 Sway keyboard layout label & switcher, as an executor for nwg-panel
 Author: Piotr Miller
 e-mail: nwg.piotr@gmail.com
@@ -66,7 +69,7 @@ Project: https://github.com/nwg-piotr/nwg-shell
 License: MIT
 
 Usage:
-0. Save this script as 'keyboard-layout' on your $PATH (e.g. '~/bin/keyboard-layout` or '~/.local/bin/keyboard-layout`), make executable.
+0. Save this script as 'keyboard-layout' on your $PATH (e.g. '~/bin/keyboard-layout` or '~/.local/bin/keyboard-layout`).
 1. Edit, to enter your `keyboard_id`, preferred `icon` and `sig_num`.
 2. In nwg-shell-config create a new executor called "executor-keyboard".
 3. Set "Script" to "keyboard-layout".
@@ -75,7 +78,7 @@ Usage:
 6. Set "Refresh on signal" to 37 (or whatever else you choose as the `sig_num` below); check the "use signal" box.
 7. Add the executor to the panel.
 
-Setting multiple keyboard layouts:
+Setting multiple layouts:
 Nwg-shell users: in the config utility set comma-separated keyboard layouts, like e.g. "pl,us".
 Others: do the same in your sway config file.
 """
@@ -90,7 +93,7 @@ keyboard_id = "9610:42:SINO_WEALTH_Gaming_KB__Keyboard"
 # Place your preferred icon name (or path) here. Leave empty ("") for no icon.
 icon = "input-keyboard"
 
-# The number of the signal to refresh the executor label, in range SIGTRMIN - SIGRTMAX (probably 34 - 64).
+# The number of the signal to refresh the executor label in range SIGTRMIN - SIGRTMAX (probably 34 - 64).
 # You may check available range with `kill -l`.
 sig_num = 37
 
@@ -115,16 +118,16 @@ def main():
                          stderr=subprocess.STDOUT)
         sys.exit(0)
 
-    # Get keyboard layout name
+    # Get keyboard layout name, strip leading and trailing quotation mark.
     o = subprocess.check_output("swaymsg -t get_inputs | jq '.[0].xkb_active_layout_name'", shell=True).decode(
-        "utf-8").strip()
+        "utf-8").strip()[1:-1]
 
     if icon:
-        # Print 2 lines: 1. icon name/path; 2. keyboard layout name (strip leading and trailing quotation marks).
-        print("{}\n{}".format(icon, o[1:-1]))
+        # Print 2 lines: 1. icon name/path; 2. keyboard layout name.
+        print("{}\n{}".format(icon, o))
     else:
         # Print the keyboard layout name.
-        print("{}".format(o[1:-1]))
+        print("{}".format(o))
 
 
 if __name__ == '__main__':
