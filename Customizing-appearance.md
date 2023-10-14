@@ -15,6 +15,8 @@ If you specify the `css-name` value for a certain item in the config file, you c
 }
 ```
 
+There are CSS names for the left, center and right side widget containers: `left-box`, `center-box` and `right-box`, which are placed inside `panel-top` and `panel-bottom`.
+
 Take a look at comments in the default `style.css` file to learn more.
 
 # Icons
