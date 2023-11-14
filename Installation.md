@@ -15,7 +15,7 @@ Install `nwg-panel` from AUR. If you'd like to run nwg-panel on a Wayland compos
 - `pactl` tool for 0.9.7 and newer (can be found in `libpulse` package on Arch or `pulseaudio-utils` package on Fedora)
 - `playerctl`
 - `python` (python3)
-- `python-dasbus`
+- `python-dasbus` (also `gir1.2-dbusmenu-gtk3-0.4` for libdebusmenu on Debian)
 - `python-gobject`
 - `python-i3ipc`
 - `python-netifaces`
