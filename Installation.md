@@ -6,6 +6,7 @@ Install `nwg-panel` from AUR. If you'd like to run nwg-panel on a Wayland compos
 - `bluez-utils`
 - `gtk-layer-shell`
 - `gtk3`
+- `libappindicator-gtk3`
 - `light` or `brightnessctl`
 - [nwg-icon-picker](https://github.com/nwg-piotr/nwg-icon-picker) [AUR]
 - `pamixer` pre 0.9.7
