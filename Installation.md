@@ -8,7 +8,7 @@ Install `nwg-panel` from the [extra] repository. If you'd like to run nwg-panel 
 - `gtk3`
 - `libappindicator-gtk3`
 - `light` or `brightnessctl`
-- [nwg-icon-picker](https://github.com/nwg-piotr/nwg-icon-picker) [AUR]
+- [nwg-icon-picker](https://github.com/nwg-piotr/nwg-icon-picker)
 - `pamixer` pre 0.9.7
 - `pactl` tool for 0.9.7 and newer (can be found in `libpulse` package on Arch or `pulseaudio-utils` package on Fedora)
 - `playerctl`
