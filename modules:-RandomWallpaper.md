@@ -1,4 +1,4 @@
-The RandomWallpaper module provides you with random wallpapers from either a local folder, or the [wallhaven.cc](wallhaven.cc) service. You can refresh them on startup, on demand or in a given time interval. You can also see the remote image info, and save it to a local folder of your choice.
+The RandomWallpaper module provides you with random wallpapers from either a local folder, or the [wallhaven.cc](wallhaven.cc) service. You can refresh them on startup, on demand or in a given time interval. You can also see the remote image info, and save the image to a local folder of your choice.
 
 ![random-wallpaper-01](https://github.com/user-attachments/assets/048b0172-6543-4d77-968a-f4dea4a5e371)
 
