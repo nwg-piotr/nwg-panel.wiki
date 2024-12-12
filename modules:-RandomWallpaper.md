@@ -1,5 +1,7 @@
 The RandomWallpaper module provides you with random wallpapers from either a local folder, or the [wallhaven.cc](wallhaven.cc) service. You can refresh them on startup, on demand or in a given time interval. You can also see the remote image info, and save the image to a local folder of your choice.
 
+`swaybg` is required
+
 ![random-wallpaper-01](https://github.com/user-attachments/assets/048b0172-6543-4d77-968a-f4dea4a5e371)
 
 ![random-wallpaper-02](https://github.com/user-attachments/assets/e2910b02-851f-463b-99c5-e6964a8e0af9)
