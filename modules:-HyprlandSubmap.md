@@ -1,6 +1,9 @@
 **This is a simple indicator of the currently selected Hyprland bindings submap. You may define a submap e.g. like this:**
 
 ```text
+# will switch to a submap called resize
+bind = $mainMod, R, submap, resize
+
 # will start a submap called "resize"
 submap = resize
 
