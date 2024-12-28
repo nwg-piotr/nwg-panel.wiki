@@ -27,7 +27,7 @@ For systems where the connected outputs change dynamically (like a laptop), you 
 > [!TIP]
 > Go to _Common_ settings (bottom-left button in the panel list) and make sure that _"Restart on display connected"_ is enabled. This will ensure that the layout you defined is applied automatically when an output is connected or disconnected.
 
-### Simple multi-monitor example:
+<h3>Simple multi-monitor example:</h3>
 
 Consider a laptop that can be used while docked (built-in display `eDP-1` + an external display `HDMI-A-1`) or undocked (only using the built-in display `eDP-1`). When docked, we want the bar in `eDP-1` to contain a taskbar and a power menu, and `HDMI-A-1` to contain a taskbar and systray. When undocked, we want a fully featured bar with taskbar, systray and power menu.
 
